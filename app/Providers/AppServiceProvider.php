@@ -2,6 +2,7 @@
 
 namespace App\Providers;
 
+use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\ServiceProvider;
 
 class AppServiceProvider extends ServiceProvider
@@ -19,6 +20,14 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        //
+        // Set default string length for MySQL compatibility (utf8mb4)
+        Schema::defaultStringLength(191);
+
+        // Clear and cache permissions on application boot
+        app()[\Spatie\Permission\PermissionRegistrar::class]->forgetCachedPermissions();
+
+        // Configure Spatie Translatable
+        // Using JSON column strategy (default)
+        // Models that need translation should use HasTranslations trait
     }
 }

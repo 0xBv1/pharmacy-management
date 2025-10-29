@@ -22,3 +22,13 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+# IDE Helper files (optional - can be committed if needed)
+# _ide_helper.php
+# .phpstorm.meta.php
+# _ide_helper_models.php
+
+# IDE specific files
+*.swp
+*.swo
+*~
