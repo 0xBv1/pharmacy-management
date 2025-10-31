@@ -1,0 +1,650 @@
+[
+  {
+    "name": "فيتامينات",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/vitamins-1.png",
+    "slug": "vitamins",
+    "description": {
+      "ar": "مجموعة واسعة من الفيتامينات والمكملات الغذائية لدعم الصحة العامة والرفاهية",
+      "en": "A wide range of vitamins and nutritional supplements to support overall health and wellness"
+    }
+  },
+  {
+    "name": "ادوية القولون",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/colon-1.png",
+    "slug": "colon",
+    "description": {
+      "ar": "أدوية لعلاج أمراض القولون ومشاكل الجهاز الهضمي",
+      "en": "Medications for treating colon diseases and digestive system problems"
+    }
+  },
+  {
+    "name": "ادوية البرد",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/cold-1.png",
+    "slug": "cold",
+    "description": {
+      "ar": "أدوية فعالة لعلاج نزلات البرد وأعراض الأنفلونزا",
+      "en": "Effective medications for treating colds and flu symptoms"
+    }
+  },
+  {
+    "name": "ادوية التركيز والانتباه",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/concentration-1.png",
+    "slug": "concentration",
+    "description": {
+      "ar": "أدوية لتحسين التركيز والانتباه والوظائف الإدراكية",
+      "en": "Medications to improve concentration, attention, and cognitive functions"
+    }
+  },
+  {
+    "name": "ادوية العضلات",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/muscle-1.png",
+    "slug": "muscle",
+    "description": {
+      "ar": "أدوية لعلاج آلام العضلات وتشنجات العضلات",
+      "en": "Medications for treating muscle pain and muscle spasms"
+    }
+  },
+  {
+    "name": "اخفاء الندبات",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/scar-1.png",
+    "slug": "scar",
+    "description": {
+      "ar": "كريمات وعلاجات فعالة لإخفاء وعلاج الندبات",
+      "en": "Effective creams and treatments to hide and treat scars"
+    }
+  },
+  {
+    "name": "حب الشباب",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/acne-1.png",
+    "slug": "acne",
+    "description": {
+      "ar": "علاجات متخصصة لمشكلة حب الشباب والبثور",
+      "en": "Specialized treatments for acne and pimple problems"
+    }
+  },
+  {
+    "name": "علاج البروستاتا",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/prostate.png",
+    "slug": "prostate",
+    "description": {
+      "ar": "أدوية لعلاج أمراض البروستاتا والمشاكل المرتبطة بها",
+      "en": "Medications for treating prostate diseases and related problems"
+    }
+  },
+  {
+    "name": "الانتفاخ والغازات",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/gases-1.png",
+    "slug": "gases",
+    "description": {
+      "ar": "أدوية للتخلص من الانتفاخ والغازات المعوية",
+      "en": "Medications to relieve bloating and intestinal gas"
+    }
+  },
+  {
+    "name": "مقوي للرجال",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/tonic.png",
+    "slug": "tonic",
+    "description": {
+      "ar": "مكملات غذائية ومقويات للصحة الجنسية للرجال",
+      "en": "Nutritional supplements and tonics for men's sexual health"
+    }
+  },
+  {
+    "name": "الخصوبة وتأخر الانجاب",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/sperm.png",
+    "slug": "sperm",
+    "description": {
+      "ar": "أدوية لتحسين الخصوبة وعلاج مشاكل تأخر الإنجاب",
+      "en": "Medications to improve fertility and treat delayed conception problems"
+    }
+  },
+  {
+    "name": "فيتامين D",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/vitamind.png",
+    "slug": "vitamind",
+    "description": {
+      "ar": "مكملات فيتامين D لدعم صحة العظام والمناعة",
+      "en": "Vitamin D supplements to support bone health and immunity"
+    }
+  },
+  {
+    "name": "تأخير الرجال",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/delay.png",
+    "slug": "delay",
+    "description": {
+      "ar": "أدوية لعلاج سرعة القذف وتحسين الأداء الجنسي",
+      "en": "Medications to treat premature ejaculation and improve sexual performance"
+    }
+  },
+  {
+    "name": "ادوية الكحة",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/cough.png",
+    "slug": "cough",
+    "description": {
+      "ar": "أدوية فعالة لعلاج الكحة والسعال الجاف والبلغم",
+      "en": "Effective medications for treating cough, dry cough, and phlegm"
+    }
+  },
+  {
+    "name": "ادوية السكر",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/diabetes.png",
+    "slug": "diabetes",
+    "description": {
+      "ar": "أدوية لعلاج مرض السكري والتحكم في مستويات السكر في الدم",
+      "en": "Medications for treating diabetes and controlling blood sugar levels"
+    }
+  },
+  {
+    "name": "مضادات الاكتئاب",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/depression.png",
+    "slug": "depression",
+    "description": {
+      "ar": "أدوية لعلاج الاكتئاب والاضطرابات المزاجية",
+      "en": "Medications for treating depression and mood disorders"
+    }
+  },
+  {
+    "name": "مذيب بلغم",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/mucus.png",
+    "slug": "mucus",
+    "description": {
+      "ar": "أدوية لتذويب البلغم وإذابة المخاط في الجهاز التنفسي",
+      "en": "Medications to dissolve phlegm and mucus in the respiratory system"
+    }
+  },
+  {
+    "name": "ادوية الضغط",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/htn.png",
+    "slug": "antihypertensive",
+    "description": {
+      "ar": "أدوية لعلاج ارتفاع ضغط الدم والتحكم في ضغط الدم",
+      "en": "Medications for treating high blood pressure and controlling blood pressure"
+    }
+  },
+  {
+    "name": "ادوية الكريسترول",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/cholesterol.png",
+    "slug": "cholesterol",
+    "description": {
+      "ar": "أدوية لخفض الكوليسترول والدهون في الدم",
+      "en": "Medications to lower cholesterol and blood fats"
+    }
+  },
+  {
+    "name": "مساج العضلات والعظام",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/massage.png",
+    "slug": "massage",
+    "description": {
+      "ar": "كريمات وزيوت للتدليك وتخفيف آلام العضلات والعظام",
+      "en": "Creams and oils for massage and relieving muscle and bone pain"
+    }
+  },
+  {
+    "name": "ادوية الحديد والانيميا",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/iron.png",
+    "slug": "iron",
+    "description": {
+      "ar": "مكملات الحديد لعلاج فقر الدم والأنيميا",
+      "en": "Iron supplements for treating anemia and iron deficiency"
+    }
+  },
+  {
+    "name": "مضادات الالتهاب",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/inflammatory.png",
+    "slug": "inflammatory",
+    "description": {
+      "ar": "أدوية مضادة للالتهابات لتخفيف الألم والالتهابات",
+      "en": "Anti-inflammatory medications to relieve pain and inflammation"
+    }
+  },
+  {
+    "name": "ادوية الامراض النفسية",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/psycho.png",
+    "slug": "psychiatric",
+    "description": {
+      "ar": "أدوية لعلاج الأمراض النفسية والاضطرابات العقلية",
+      "en": "Medications for treating psychiatric diseases and mental disorders"
+    }
+  },
+  {
+    "name": "مخدر موضعي",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/anethesia.png",
+    "slug": "anethesia",
+    "description": {
+      "ar": "مخدرات موضعية لتسكين الألم في منطقة معينة",
+      "en": "Local anesthetics for pain relief in a specific area"
+    }
+  },
+  {
+    "name": "المسكنات",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/analgesic.png",
+    "slug": "analgesic",
+    "description": {
+      "ar": "أدوية مسكنة للألم بجميع درجاته",
+      "en": "Pain relievers for all levels of pain"
+    }
+  },
+  {
+    "name": "المضاد الحيوي",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/antibiotic.png",
+    "slug": "antibiotic",
+    "description": {
+      "ar": "مضادات حيوية لعلاج الالتهابات البكتيرية",
+      "en": "Antibiotics for treating bacterial infections"
+    }
+  },
+  {
+    "name": "دواء الصداع النصفي",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/migraine.png",
+    "slug": "migraine",
+    "description": {
+      "ar": "أدوية متخصصة لعلاج الصداع النصفي والصداع الشديد",
+      "en": "Specialized medications for treating migraines and severe headaches"
+    }
+  },
+  {
+    "name": "قرحة المعدة",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/ulcer.png",
+    "slug": "ulcer",
+    "description": {
+      "ar": "أدوية لعلاج قرحة المعدة والجهاز الهضمي",
+      "en": "Medications for treating stomach ulcers and digestive system"
+    }
+  },
+  {
+    "name": "مضادات الحساسية",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/allergy.png",
+    "slug": "allergy",
+    "description": {
+      "ar": "أدوية لعلاج الحساسية وأعراضها المختلفة",
+      "en": "Medications for treating allergies and their various symptoms"
+    }
+  },
+  {
+    "name": "النقرص",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/gout.png",
+    "slug": "gout",
+    "description": {
+      "ar": "أدوية لعلاج النقرس وآلام المفاصل المرتبطة به",
+      "en": "Medications for treating gout and associated joint pain"
+    }
+  },
+  {
+    "name": "الروماتزم",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/rheumatic.png",
+    "slug": "rheumatic",
+    "description": {
+      "ar": "أدوية لعلاج الروماتيزم والتهابات المفاصل",
+      "en": "Medications for treating rheumatism and joint inflammation"
+    }
+  },
+  {
+    "name": "مهدئات",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/calm.png",
+    "slug": "anti-epileptic",
+    "description": {
+      "ar": "أدوية مهدئة لعلاج الصرع والاضطرابات العصبية",
+      "en": "Sedative medications for treating epilepsy and neurological disorders"
+    }
+  },
+  {
+    "name": "مقويات مناعة",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/immunity.png",
+    "slug": "immunity",
+    "description": {
+      "ar": "مكملات غذائية لتقوية الجهاز المناعي",
+      "en": "Nutritional supplements to strengthen the immune system"
+    }
+  },
+  {
+    "name": "ادوية المخ",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/brain.png",
+    "slug": "brain",
+    "description": {
+      "ar": "أدوية لتحسين وظائف المخ والذاكرة",
+      "en": "Medications to improve brain functions and memory"
+    }
+  },
+  {
+    "name": "فاتح شهية",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/appetizer.png",
+    "slug": "appetizer",
+    "description": {
+      "ar": "أدوية لفتح الشهية وتحسين الرغبة في الطعام",
+      "en": "Medications to stimulate appetite and improve desire for food"
+    }
+  },
+  {
+    "name": "مرطب الجلد",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/emollient.png",
+    "slug": "emollient",
+    "description": {
+      "ar": "كريمات ومرطبات للعناية بالبشرة الجافة",
+      "en": "Creams and moisturizers for dry skin care"
+    }
+  },
+  {
+    "name": "مضاد فطريات",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/antifungal.png",
+    "slug": "antifungal",
+    "description": {
+      "ar": "أدوية لعلاج الالتهابات الفطرية في الجلد والأظافر",
+      "en": "Medications for treating fungal infections in skin and nails"
+    }
+  },
+  {
+    "name": "مضاد للقشرة",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/dandruff.png",
+    "slug": "dandruff",
+    "description": {
+      "ar": "شامبو وعلاجات للتخلص من قشرة الرأس",
+      "en": "Shampoos and treatments to get rid of dandruff"
+    }
+  },
+  {
+    "name": "كالسيوم وعظام",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/calcium.png",
+    "slug": "calcium",
+    "description": {
+      "ar": "مكملات الكالسيوم لدعم صحة العظام والأسنان",
+      "en": "Calcium supplements to support bone and dental health"
+    }
+  },
+  {
+    "name": "موسع الشعب",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/bronchodilator.png",
+    "slug": "bronchodilator",
+    "description": {
+      "ar": "أدوية لتوسيع الشعب الهوائية وتحسين التنفس",
+      "en": "Medications to dilate airways and improve breathing"
+    }
+  },
+  {
+    "name": "تفتيح البشرة",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/whitening.png",
+    "slug": "whitening",
+    "description": {
+      "ar": "كريمات ومستحضرات لتفتيح البشرة وتوحيد لونها",
+      "en": "Creams and preparations to whiten skin and even out skin tone"
+    }
+  },
+  {
+    "name": "الملينات",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/laxative.png",
+    "slug": "laxative",
+    "description": {
+      "ar": "أدوية ملينة لعلاج الإمساك وتحسين حركة الأمعاء",
+      "en": "Laxative medications to treat constipation and improve bowel movement"
+    }
+  },
+  {
+    "name": "زنك",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/zinc.png",
+    "slug": "zinc",
+    "description": {
+      "ar": "مكملات الزنك لدعم المناعة وصحة الجلد",
+      "en": "Zinc supplements to support immunity and skin health"
+    }
+  },
+  {
+    "name": "موانع الحمل",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/contraceptive.png",
+    "slug": "contraceptive",
+    "description": {
+      "ar": "أدوية ووسائل منع الحمل المختلفة",
+      "en": "Various contraceptive medications and methods"
+    }
+  },
+  {
+    "name": "ادوية الاسهال",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/diarrhea.png",
+    "slug": "diarrhea",
+    "description": {
+      "ar": "أدوية لعلاج الإسهال والاضطرابات المعوية",
+      "en": "Medications for treating diarrhea and intestinal disorders"
+    }
+  },
+  {
+    "name": "ادوية الديدان",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/worms.png",
+    "slug": "anthelmintic",
+    "description": {
+      "ar": "أدوية لعلاج الديدان المعوية والطفيليات",
+      "en": "Medications for treating intestinal worms and parasites"
+    }
+  },
+  {
+    "name": "فيتامين بي",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/vitaminb.png",
+    "slug": "vitaminb",
+    "description": {
+      "ar": "مكملات فيتامين ب المركب لدعم الطاقة والجهاز العصبي",
+      "en": "B-complex vitamin supplements to support energy and nervous system"
+    }
+  },
+  {
+    "name": "ادوية الحموضة",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/acidity.png",
+    "slug": "antacid",
+    "description": {
+      "ar": "أدوية لعلاج الحموضة وحرقة المعدة",
+      "en": "Medications for treating acidity and heartburn"
+    }
+  },
+  {
+    "name": "عسر الهضم",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/digestion.png",
+    "slug": "digestion",
+    "description": {
+      "ar": "أدوية لتحسين عملية الهضم وعلاج عسر الهضم",
+      "en": "Medications to improve digestion and treat indigestion"
+    }
+  },
+  {
+    "name": "تسريع الالتئام",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/healing.png",
+    "slug": "healing",
+    "description": {
+      "ar": "كريمات ومراهم لتسريع التئام الجروح والشفاء",
+      "en": "Creams and ointments to accelerate wound healing and recovery"
+    }
+  },
+  {
+    "name": "مدر للبول",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/diuretic.png",
+    "slug": "diuretic",
+    "description": {
+      "ar": "أدوية مدرة للبول لعلاج احتباس السوائل",
+      "en": "Diuretic medications to treat fluid retention"
+    }
+  },
+  {
+    "name": "المغص والتقلصات",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/spasm.png",
+    "slug": "spasm",
+    "description": {
+      "ar": "أدوية لعلاج المغص والتقلصات العضلية",
+      "en": "Medications for treating colic and muscle spasms"
+    }
+  },
+  {
+    "name": "ملطف الجلد",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/emollient-1.png",
+    "slug": "soothing-topical",
+    "description": {
+      "ar": "كريمات ملطفة للجلد المتهيج والملتهب",
+      "en": "Soothing creams for irritated and inflamed skin"
+    }
+  },
+  {
+    "name": "مضادات اكسدة",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/oxidant.png",
+    "slug": "oxidant",
+    "description": {
+      "ar": "مكملات مضادة للأكسدة لحماية الخلايا من التلف",
+      "en": "Antioxidant supplements to protect cells from damage"
+    }
+  },
+  {
+    "name": "ادوية الصدفية",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/psoriasis.png",
+    "slug": "psoriasis",
+    "description": {
+      "ar": "أدوية وعلاجات متخصصة لمرض الصدفية الجلدي",
+      "en": "Specialized medications and treatments for psoriasis skin disease"
+    }
+  },
+  {
+    "name": "فتامين c",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/vitaminc.png",
+    "slug": "vitaminc",
+    "description": {
+      "ar": "مكملات فيتامين C لدعم المناعة وصحة الجلد",
+      "en": "Vitamin C supplements to support immunity and skin health"
+    }
+  },
+  {
+    "name": "مضادات جلطات",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/clot.png",
+    "slug": "clot",
+    "description": {
+      "ar": "أدوية لمنع تكون الجلطات الدموية",
+      "en": "Medications to prevent blood clot formation"
+    }
+  },
+  {
+    "name": "مضادات التورم",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/edema.png",
+    "slug": "edema",
+    "description": {
+      "ar": "أدوية لعلاج التورم والاحتباس السوائل",
+      "en": "Medications for treating swelling and fluid retention"
+    }
+  },
+  {
+    "name": "ادوية السخونية",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/antipyretic.png",
+    "slug": "antipyretic",
+    "description": {
+      "ar": "أدوية لخفض الحرارة وعلاج الحمى",
+      "en": "Medications to reduce fever and treat high temperature"
+    }
+  },
+  {
+    "name": "مضاد فيروسات",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/antiviral.png",
+    "slug": "antiviral",
+    "description": {
+      "ar": "أدوية مضادة للفيروسات لعلاج الالتهابات الفيروسية",
+      "en": "Antiviral medications for treating viral infections"
+    }
+  },
+  {
+    "name": "ضغط الدم",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/hypotension.png",
+    "slug": "hypotension",
+    "description": {
+      "ar": "أدوية لعلاج انخفاض ضغط الدم",
+      "en": "Medications for treating low blood pressure"
+    }
+  },
+  {
+    "name": "الاورام",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/tumor.png",
+    "slug": "tumor",
+    "description": {
+      "ar": "أدوية لعلاج الأورام والسرطانات",
+      "en": "Medications for treating tumors and cancers"
+    }
+  },
+  {
+    "name": "مضادات حيوية (بنسلين)",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/penicillin.png",
+    "slug": "penicillin",
+    "description": {
+      "ar": "مضادات حيوية من فئة البنسلين لعلاج الالتهابات البكتيرية",
+      "en": "Penicillin class antibiotics for treating bacterial infections"
+    }
+  },
+  {
+    "name": "ادوية القئ",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/vomit.png",
+    "slug": "vomit",
+    "description": {
+      "ar": "أدوية لعلاج القيء والغثيان",
+      "en": "Medications for treating vomiting and nausea"
+    }
+  },
+  {
+    "name": "حمض الفوليك",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/folic.png",
+    "slug": "folic",
+    "description": {
+      "ar": "مكملات حمض الفوليك مهمة للنساء الحوامل وصحة الخلايا",
+      "en": "Folic acid supplements important for pregnant women and cell health"
+    }
+  },
+  {
+    "name": "مضادات الطفيليات",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/parasite.png",
+    "slug": "parasite",
+    "description": {
+      "ar": "أدوية لعلاج الالتهابات الطفيلية المختلفة",
+      "en": "Medications for treating various parasitic infections"
+    }
+  },
+  {
+    "name": "ادوية الازمة",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/asthma.png",
+    "slug": "asthma",
+    "description": {
+      "ar": "أدوية لعلاج الربو والتهابات الجهاز التنفسي",
+      "en": "Medications for treating asthma and respiratory tract infections"
+    }
+  },
+  {
+    "name": "المطهرات",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/desinfectant.png",
+    "slug": "desinfectant",
+    "description": {
+      "ar": "مطهرات ومنظفات للجروح والجلد",
+      "en": "Disinfectants and cleansers for wounds and skin"
+    }
+  },
+  {
+    "name": "ادوية الغثيان",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/nausea.png",
+    "slug": "nausea",
+    "description": {
+      "ar": "أدوية لعلاج الغثيان والدوار",
+      "en": "Medications for treating nausea and dizziness"
+    }
+  },
+  {
+    "name": "سكر صناعي",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/sugar.png",
+    "slug": "sugar",
+    "description": {
+      "ar": "بدائل السكر الصناعية للمرضى السكري",
+      "en": "Artificial sugar substitutes for diabetic patients"
+    }
+  },
+  {
+    "name": "الاسبرين",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/aspirin.png",
+    "slug": "aspirin",
+    "description": {
+      "ar": "الأسبرين لعلاج الألم والحرارة ومنع الجلطات",
+      "en": "Aspirin for treating pain, fever, and preventing blood clots"
+    }
+  },
+  {
+    "name": "الامصال واللقاح",
+    "image": "https://pharmacy.perfect-solution4u.com/wp-content/uploads/2024/07/vaccine.png",
+    "slug": "vaccine",
+    "description": {
+      "ar": "اللقاحات والأمصال للوقاية من الأمراض",
+      "en": "Vaccines and serums for disease prevention"
+    }
+  }
+]

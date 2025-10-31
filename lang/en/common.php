@@ -14,5 +14,7 @@ return [
     'actions' => 'Actions',
     'yes' => 'Yes',
     'no' => 'No',
+    'or' => 'Or',
+    'back' => 'Back',
 ];
 

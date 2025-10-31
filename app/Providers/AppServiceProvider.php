@@ -2,6 +2,9 @@
 
 namespace App\Providers;
 
+use App\Events\PharmacyReviewApproved;
+use App\Listeners\RecalculatePharmacyRating;
+use Illuminate\Support\Facades\Event;
 use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\ServiceProvider;
 
@@ -29,5 +32,11 @@ class AppServiceProvider extends ServiceProvider
         // Configure Spatie Translatable
         // Using JSON column strategy (default)
         // Models that need translation should use HasTranslations trait
+
+        // Register event listeners
+        Event::listen(
+            PharmacyReviewApproved::class,
+            RecalculatePharmacyRating::class
+        );
     }
 }

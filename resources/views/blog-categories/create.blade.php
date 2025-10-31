@@ -1,0 +1,76 @@
+@extends('layouts.dashboard')
+
+@section('title', __('blogs.add_category'))
+
+@section('content')
+<div>
+    <div class="mb-6">
+        <a href="{{ route('blog-categories.index') }}" class="text-blue-600 hover:text-blue-800 dark:text-blue-400">
+            ← {{ __('common.cancel') }}
+        </a>
+        <h1 class="text-3xl font-bold text-gray-900 dark:text-white mt-4">{{ __('blogs.add_category') }}</h1>
+    </div>
+
+    <div class="bg-white dark:bg-gray-800 shadow rounded-lg p-6">
+        <form action="{{ route('blog-categories.store') }}" method="POST">
+            @csrf
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                    <label for="name_ar" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">{{ __('blogs.name_ar') }}</label>
+                    <input type="text" id="name_ar" name="name[ar]" value="{{ old('name.ar') }}" required
+                           class="w-full px-3 py-2 border border-gray-300 dark:border-gray-700 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:text-white">
+                    @error('name.ar')
+                        <p class="mt-1 text-sm text-red-600">{{ $message }}</p>
+                    @enderror
+                </div>
+
+                <div>
+                    <label for="name_en" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">{{ __('blogs.name_en') }}</label>
+                    <input type="text" id="name_en" name="name[en]" value="{{ old('name.en') }}" required
+                           class="w-full px-3 py-2 border border-gray-300 dark:border-gray-700 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:text-white">
+                    @error('name.en')
+                        <p class="mt-1 text-sm text-red-600">{{ $message }}</p>
+                    @enderror
+                </div>
+
+                <div class="md:col-span-2">
+                    <label for="description_ar" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">{{ __('blogs.description_ar') }}</label>
+                    <textarea id="description_ar" name="description[ar]" rows="3"
+                              class="w-full px-3 py-2 border border-gray-300 dark:border-gray-700 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:text-white">{{ old('description.ar') }}</textarea>
+                    @error('description.ar')
+                        <p class="mt-1 text-sm text-red-600">{{ $message }}</p>
+                    @enderror
+                </div>
+
+                <div class="md:col-span-2">
+                    <label for="description_en" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">{{ __('blogs.description_en') }}</label>
+                    <textarea id="description_en" name="description[en]" rows="3"
+                              class="w-full px-3 py-2 border border-gray-300 dark:border-gray-700 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:text-white">{{ old('description.en') }}</textarea>
+                    @error('description.en')
+                        <p class="mt-1 text-sm text-red-600">{{ $message }}</p>
+                    @enderror
+                </div>
+
+                <div>
+                    <label for="status" class="flex items-center">
+                        <input type="checkbox" id="status" name="status" value="1" {{ old('status', true) ? 'checked' : '' }}
+                               class="rounded border-gray-300 text-blue-600 shadow-sm focus:border-blue-300 focus:ring focus:ring-blue-200 focus:ring-opacity-50">
+                        <span class="ml-2 text-sm text-gray-700 dark:text-gray-300">{{ __('blogs.status') }}: {{ __('blogs.active') }}</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="mt-6 flex justify-end space-x-4">
+                <a href="{{ route('blog-categories.index') }}" class="px-4 py-2 border border-gray-300 dark:border-gray-700 rounded-md text-gray-700 dark:text-gray butter-300 hover:bg-gray-50 dark:hover:bg-gray-700">
+                    {{ __('common.cancel') }}
+                </a>
+                <button type="submit" class="px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700">
+                    {{ __('common.save') }}
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+@endsection
+
